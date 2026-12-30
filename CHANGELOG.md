@@ -9,6 +9,11 @@ labelled `[proved]`, `[measured]`, `[design]`, `[inferred]`, `[unverified]`.
 > `../lean-export-shard/FIX-NOTES.md` (there is no local `FIX-NOTES.md` in this
 > crate).
 
+## [0.1.3] - 2026-12-30
+
+### Changed
+- Metadata only: add `repository` (GitHub) and `homepage` (crates.io) links; no code changes.
+
 ## [0.1.2] - 2026-12-30
 
 ### Changed
