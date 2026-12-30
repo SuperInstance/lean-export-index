@@ -1282,8 +1282,8 @@ impl IndexBuilder {
                     }
                 }
             }
-            for i in 0..node.n_children as usize {
-                self.stack.push(node.children[i]);
+            for &child in &node.children[..node.n_children as usize] {
+                self.stack.push(child);
             }
         }
         for id in &parsed.all_ids {

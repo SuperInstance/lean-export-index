@@ -385,8 +385,8 @@ pub fn encode_expr(node: &ExprNode, out: &mut Vec<u8>) {
             crate::varint::put_varint(out, node.const_name.unwrap_or(0));
         }
         _ => {
-            for i in 0..node.n_children as usize {
-                crate::varint::put_varint(out, node.children[i]);
+            for &child in &node.children[..node.n_children as usize] {
+                crate::varint::put_varint(out, child);
             }
         }
     }
