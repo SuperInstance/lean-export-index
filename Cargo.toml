@@ -22,7 +22,6 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "Constant-memory on-disk index, positional stats and checker-capacity model for lean4export NDJSON streams"
-repository = "https://github.com/SuperInstance/lean-export-index"
 homepage = "https://crates.io/crates/lean-export-index"
 documentation = "https://docs.rs/lean-export-index"
 readme = "README.md"
@@ -38,6 +37,7 @@ categories = [
     "development-tools",
 ]
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/lean-export-index"
 
 [lib]
 name = "lean_export_index"
