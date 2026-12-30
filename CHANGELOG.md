@@ -9,6 +9,20 @@ labelled `[proved]`, `[measured]`, `[design]`, `[inferred]`, `[unverified]`.
 > `../lean-export-shard/FIX-NOTES.md` (there is no local `FIX-NOTES.md` in this
 > crate).
 
+## [0.1.5] - 2026-12-30
+
+### Fixed
+- clippy 1.101 drift: needless_range_loop rewrite, behavior-preserving.
+  `src/scan.rs` and `src/store.rs` now iterate the child slice directly
+  (`&node.children[..node.n_children as usize]`) instead of indexing it with a
+  range loop. Index bytes, digests and golden outputs are unchanged.
+
+### Changed
+- The published manifest is the human `Cargo.toml` again (it had been replaced
+  by the cargo-normalized copy); `repository`, `homepage` and
+  `documentation` values are unchanged and `.github/` is now excluded from
+  the package. No behaviour change beyond the rewrite above.
+
 ## [0.1.3] - 2026-12-30
 
 ### Changed
